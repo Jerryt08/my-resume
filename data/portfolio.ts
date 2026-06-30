@@ -48,12 +48,6 @@ export const profile = {
       href: "https://linkedin.com/in/jerry-l-torres",
       external: true,
     },
-    // TODO: Replace this placeholder with your GitHub URL when ready.
-    {
-      label: "GitHub",
-      href: "https://github.com/",
-      external: true,
-    },
     {
       label: "Resume PDF",
       href: "/resume.pdf",
